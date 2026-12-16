@@ -20,7 +20,9 @@ export default defineUserConfig({
         ["link", { rel: "icon", href: "/icon.svg" }],
     ],
 
-    bundler: viteBundler(),
+    // The theme helper imports VuePress' virtual `@temp` modules, which only resolve
+    // when it is bundled into the SSR build rather than loaded from node_modules.
+    bundler: viteBundler({ viteOptions: { ssr: { noExternal: ["@vuepress/theme-helper"] } } }),
 
     theme: defaultTheme({
         logo: "/icon.svg",
