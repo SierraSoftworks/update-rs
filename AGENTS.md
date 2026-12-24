@@ -38,7 +38,7 @@ are threaded together by relaunching the binary with
 ## Before you push — reproduce CI locally
 
 CI (`.github/workflows/ci.yml`) has three jobs (lint, test on
-Linux/Windows/macOS, docs). Run the full set below and make sure it's clean:
+Linux/Windows, docs). Run the full set below and make sure it's clean:
 
 ```sh
 cargo fmt --all                                            # then: git add the result
